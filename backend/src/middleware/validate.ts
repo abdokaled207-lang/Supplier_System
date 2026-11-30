@@ -8,7 +8,8 @@ export function validate(schema: ZodSchema, source: "body" | "query" | "params" 
     if (!parsed.success) {
       return next(errors.badRequest("Validation failed", parsed.error.flatten()));
     }
-    req[source] = parsed.data;
+    // Express 5 exposes req.query as a getter-only property, so plain assignment throws.
+    Object.defineProperty(req, source, { value: parsed.data, writable: true, configurable: true, enumerable: true });
     next();
   };
 }
