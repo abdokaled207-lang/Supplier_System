@@ -1,6 +1,6 @@
-# Roti Chani System
+# Supplier Management System
 
-An order/stock/payment management system for a small roti business. The original business schema is preserved at `docs/legacy/v3.sql` (reference only); the live schema is maintained as Prisma migrations in `backend/prisma/`.
+A full-stack order, stock and payment management system.
 
 ## Stack
 
