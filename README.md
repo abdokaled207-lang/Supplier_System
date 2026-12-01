@@ -33,8 +33,6 @@ An order/stock/payment management system for a small roti business. The original
     npm run dev                      # http://localhost:5173
     ```
 
-Login with the seeded admin: `admin@roti.local` / `Admin123!`.
-
 ## Commands
 
 | Task | Command (from `backend/` or `frontend/`) |
